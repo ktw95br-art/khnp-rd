@@ -1,0 +1,8 @@
+{
+  "name": "방사선 선량률 예측·작업이력 검색 도우미 2",
+  "description": "방사선 안전관리자를 위한 운전변수 기반 예상 선량률 예측 및 과거 작업 피폭 이력 검색 지원 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
